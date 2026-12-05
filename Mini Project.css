@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f1ea;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #2b4c3f;
+    color: white;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 14px;
+    color: #d8e3de;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.intro {
+    text-align: center;
+    padding: 30px 10px 45px;
+    border-bottom: 1px solid #ddd6c8;
+}
+
+.small-heading {
+    font-size: 12px;
+    font-weight: bold;
+    color: #2b4c3f;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.intro h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 12px;
+    color: #1a1a1a;
+}
+
+.description {
+    color: #555;
+    max-width: 480px;
+    margin: 0 auto 24px;
+    font-size: 15px;
+}
+
+#searchForm {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+#searchInput {
+    width: 300px;
+    padding: 10px 14px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 15px;
+}
+#searchForm button {
+    padding: 10px 20px;
+    background-color: #2b4c3f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+#searchForm button:hover {
+    background-color: #1f382e;
+}
+.recipes {
+    margin-top: 35px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+#resultsLabel {
+    font-size: 14px;
+    color: #666;
+}
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
+}
+.recipe-card {
+    background-color: white;
+    border: 1px solid #ddd6c8;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.recipe-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #ddd6c8;
+    font-size: 13px;
+    color: #666;
+}

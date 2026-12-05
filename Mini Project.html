@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gupta's Restaurant</title>
+    <link rel="stylesheet" href="/Mini Project.css">
+    <script src="/Mini Project.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h2>Gupta's Restaurant</h2>
+        <p>Discover something delicious.</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p class="small-heading">A COLLECTION OF DELICIOUS DISHES</p>
+            <h1>Find Something<br>Worth Trying.</h1>
+            <p class="description">
+                Explore Indian favourites and discover dishes from around the world.
+            </p>
+
+            <form id="searchForm">
+                <input type="text" id="searchInput" placeholder="Search dishes..." required>
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <section class="recipes">
+            <div class="section-heading">
+                <h2>Recipes</h2>
+                <p id="resultsLabel">Loading Indian recipes...</p>
+            </div>
+
+            <div class="recipe-grid" id="recipeGrid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Powered by TheMealDB</p>
+    </footer>
+</body>
+</html>
